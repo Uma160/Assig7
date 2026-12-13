@@ -33,6 +33,6 @@ public class TaskD {
 
         System.out.printf(Locale.US, "%d %.2f\n", count, sum);
 
-        scanner.close();
+       
     }
 }
