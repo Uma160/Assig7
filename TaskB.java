@@ -30,6 +30,6 @@ public class TaskB {
 
         System.out.println(count);
 
-        scanner.close();
+        
     }
 }
