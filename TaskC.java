@@ -29,6 +29,6 @@ public class TaskC {
             System.out.print(firstList.get(i) + " ");
         }
 
-        scanner.close();
+        
     }
 }
